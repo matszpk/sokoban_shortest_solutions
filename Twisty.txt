@@ -1,0 +1,47 @@
+;Title: Twisty
+;Description: The Twisty collection of Sokoban positions is copyright Martin P Holland
+             <m.holland@noether.freeserve.co.uk> These levels may be distributed freely as
+;             long as this copyright message is retained.
+;Author: Martin P Holland
+;Email: m.holland@noether.freeserve.co.uk
+
+#########
+#   #   #
+# $   $ #
+## # # ##
+#  # # #
+#  #.# ##
+# $...$@#
+## #.#  #
+ # #.# ##
+ # #.#  #
+ #$ $ $ #
+ #   #  #
+ ########
+;Title: #1
+
+#########
+#   #   #
+# +*$$. #
+# . $ . #
+##*$#$*##
+# . $ . #
+# .$$ . #
+#   #   #
+#########
+;Title: #2
+
+####
+#  ########
+# $   $@$ #
+#  ## ##  #
+## # . #  #
+ #  *..# ###
+ # # ..  $ #
+ # # ..# # #
+## ## ##   #
+# $ $   $ ##
+#    ##  ##
+##########
+;Title: #3
+

@@ -1,0 +1,329 @@
+;Title: The maelstrom collection
+;Description: Author's note: The collection ranges from the pretty small (5 objects, 8x9
+;             squares) through the mid-sized (13 objects, 15x11 squares) right up to the large
+             (one puzzle with 57 objects 23x24 squares). Just browse for the kind of
+;             challenge you like. The puzzles are in rough order of difficulty. I designed the
+;             maze layout and goals for all the puzzles, and many but not all of the small
+;             puzzles use computer-generated start positions. A few of the puzzles feature
+;             unexpected twists within lengthy solutions and require substantial imagination,
+;             and the others I hope are at least interesting. A fully-featured Sokoban player
+             (with drag and drop movement of objects, mouse movement of the man, ability to
+;             keep your place if you quit and return to the puzzle another time) is strongly
+;             recommended for the medium to larger puzzles, though not strictly necessary.
+;Author: David Holland
+;Email: dholland@dholland.karoo.co.uk
+
+ #######
+ #     ###
+ # .* .  #
+ #.## #$$#
+##*#.    ##
+# $ . .#  #
+# . ##$   #
+###$ $@$ ##
+  #   ####
+  #####
+;Title: Maelstrom Collection #1
+
+    #########
+    #   #   #
+    #  . $. #
+    ##$### ##
+#####   #   #####
+#  ##$.*$..$##  #
+#     . # .  $  #
+# $#  $ # $  #. #
+## ##.#####.## ##
+# .# $  #  $ #$ #
+#  $  .$#$.   . #
+#  ##$..@..$##  #
+#####   #   #####
+    ## ###$##
+    #  $ .  #
+    #   #   #
+    #########
+;Title: Maelstrom Collection #2
+
+#### ######
+#  ###    #
+#  #   ...#
+#  #  #...#
+## ##$ #  #
+ # $   #  #
+##@$## # ##
+# $$      #
+#  $ ## $ #
+## #$####$###
+#...*.  $ $ #
+#  .  #     #
+#############
+;Title: Maelstrom Collection #3
+
+ ###########
+ #         ####
+## #######    #####
+# $#  #  ####     ##
+#    $$ .#  # $$$  #
+#  #  # *#.$  $  # #
+##  #  #.#.#  #$   #
+#  $#.*....## $   ##
+#  $  #....@# $ ###
+## $$$#.... # ###
+###   #######  #
+  ##         $ #
+   ##########  #
+            ####
+;Title: Maelstrom Collection #4
+
+        ####
+  #######  #
+  #       $#
+  # *####. #
+  # .   #.$#
+####$#$.#. ####
+#  $ #  $     #
+# ##.#  ####* #
+# # .#### @   #
+# #  $     #  #
+#    ##    ####
+############
+;Title: Maelstrom Collection #5
+
+   #######
+ ###  #  ##
+## $    $@#
+# $ $ #.# #
+# ## #..# #
+# #   . # #
+# #   *.$ #
+# ## ######
+#    #
+######
+;Title: Maelstrom Collection #6
+
+#################
+#     #   #     #
+# .$.$. .  $.$. #
+## *#$## ##$#. ##
+ #      $.#  $ #
+ ## ###*.*# # ##
+ #  #.* $ * #  #
+ # * $.$@$.$ * #
+ #  # * $ *.#  #
+ ## # #*.*### ##
+ # $  #.$      #
+## .#$## ##$#* ##
+# .$.$  . .$.$. #
+#     #   #     #
+#################
+;Title: Maelstrom Collection #7
+
+       ####
+ #######  #
+ #  ##  $ ##
+ # $    $  #
+ # ###$#$# ####
+## ##  .$..#  #
+#   #  .$.    #
+# $  # #####$ #
+##$  #$...    #
+ #@. .$..* ####
+ ###########
+;Title: Maelstrom Collection #8
+
+########
+#      ##
+#  # ** #
+#   $ . #
+##$#$#.##
+#  *@$. #
+# . #.$ #
+##     ##
+ #######
+;Title: Maelstrom Collection #9
+
+########
+#      ##
+#  # ** #
+#   $   #
+##*#*# ##
+#  *@*  #
+#   #.* #
+##     ##
+ #######
+;Title: Maelstrom Collection #9 variant
+
+          ####
+###########  #
+#   #   # $  #
+#  $   $ $ $ #
+##$ #*## ## ##
+ # $#.*.*.*  #
+ ##  ..*..#  #
+ # $#*+*.*#$ #
+ #  #..*..  ##
+ #  *.*.*.#$ #
+ ## ## ##*# $##
+ # $ $ $   $  #
+ #  $ #   #   #
+ #  ###########
+ ####
+;Title: Maelstrom Collection #10
+
+  ####
+  #@ #####
+###$$*   #
+# * $ *# #
+# #. $ . #
+#   .. ###
+#####  #
+    ####
+;Title: Maelstrom Collection #11
+
+     ####
+     #  #
+     # $######
+     #  #    #
+     #.$#$## ##########
+     #.   ..   $      #
+     #.$#$**$#   #$#$ #
+######  # .. #$ $ $  ##
+#      ##$..$#   $   #
+# ####### .. ######$###
+#   $ $ $$.#$$ $ $    #
+# #...*...$..*....*.# #
+# #...*.#....#..*.*.# #
+# # $ $ $ **$$ $  $ # #
+# ####### #. ######## #
+# #     #$*.$##       #
+# #@$ $ # .. #  #######
+# ####$ #$..$#$.#
+#  $ $    ##   .#
+# $    $#    #$.#
+######  ######  #
+     ####    #$ #
+             #  #
+             ####
+;Title: Maelstrom Collection #12
+
+  #####
+  #  @###
+### #$  #
+# $* .  #
+# . .*# #
+## ## $ #
+ #    ###
+ ######
+;Title: Maelstrom Collection #13
+
+###################
+#      #          #
+# $ $    @$ $ $ $ #
+###$#  $#.#$  #$###
+  #  #  #.#  #  #
+  ##  ###.###  ##
+   ##  ##.##  ##
+    ##.. . ..##
+    ##..$.$..##
+   ##  ##.##  ##
+  ##  ###.###  ##
+  #  #  #.#  #  #
+###$#  $#.#$  #$###
+# $ $    ..   $ $ #
+#      #   #      #
+###################
+;Title: Maelstrom Collection #14
+
+ #######  #### ####
+ #  #  #  #  ###  #
+ # $$  #### $ $   #
+ #  #$ #  # $  $  #
+ ## #@    #   ## ##
+  # #$ #$ #   $  #
+  # #  # ## $ #  #
+ ## #### ####$####
+ #   $ # #     #
+ #  # .* ..$#  #
+### # .  $. # ##
+# .* ##   ##  * #
+# ..* ##### $.. #
+##...$     ..*. #
+ #  .###### ## ##
+ ######   #    #
+          ######
+;Title: Maelstrom Collection #15
+
+    ####
+ ####  #
+ #  #  ##
+ #  *.  ###
+ # .*.#   #
+###$.$$ # #
+#@$...##  #
+# #$# $  ##
+#   #  ###
+#### $ #
+   #   #
+   #####
+;Title: Maelstrom Collection #16
+
+    ####
+   ##  ########
+  ##   $  #   #
+  #   $ .  .  #
+### # $ *#$#$##
+# $ ####  ... #
+# # #   #$##  #
+# #.# *   #  ###
+# .* # * *  #  #
+##$ .#$.$.#.@  #
+#  #. .$. #$** #
+#  *.###  # . ##
+# $$ $ #### . #
+##   #    #*$$#
+ ##    ##     #
+  #############
+;Title: Maelstrom Collection #17
+
+   ####
+####  ####
+# $ .. $ #
+# # ** # #
+# # .* # #
+#  $.*   #
+### ##$###
+  #   @#
+  ######
+;Title: Maelstrom Collection #18
+
+  ####
+  #  #####
+ ##$ #   #### #####
+## $   $  $ ###   #
+# $   #*#   ## $  #
+#   ###+###    # ##
+## # ......# $ $ ##
+ # # *****.. # $  #
+##  #*.*.*## $ $  #
+#  $#..*..#### #  #
+#     ###  ###  ###
+### $   $$      #
+  #######  ######
+        #### ####
+;Title: Maelstrom Collection #19
+
+          ####
+   ########  #
+ ###  # $ $$ #
+ # $ $$   #  ####
+ #    $ ##  ##  #
+ ###  #  #   $$ #
+   # #.. ##  #  #
+ ### #.+.. #   ##
+##.. $ $ #$. $  #
+# .. #### . ### #
+# ** .   .$. $  #
+#  ##############
+####
+;Title: Maelstrom Collection #20
+

@@ -1,0 +1,17 @@
+;Title: The First One
+;Description: Better luck next time
+;Author: Muhammad Umar
+;Email: muhammad.umar@esstec.com.pk
+
+ ##########
+ #. .... .#
+ #$##  ##$#
+##        ##
+#.  #  #  .#
+#    ##    #
+##        ##
+ # $$$$$$ #
+ #   @    #
+ ##########
+;Title: Smiley
+

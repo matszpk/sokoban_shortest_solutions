@@ -1,0 +1,24 @@
+;Title: Trapdooooooooors
+;Description: Note that there are as many o's in the title as there are trapdoors in the
+;             level. Like most levels with "fixed topology" this too is above all a matter of
+;             logical analysis. So if you are quick it will take you about 10 minutes to
+;             solve. 10 minutes of breathless run, not of thinking, though ;-)
+;Author: Wilfrid Geiser
+;Email: spurredhound-sokoban@yahoo.de
+
+#################
+#   #  #    #   #
+#   $  # $$ $   #
+##$##  #    ##$##
+#  ##$## ##$## #
+#  $   ..$   # #
+#  ####..#  @# #
+###  ##$###### #
+  #  $   #.... #
+  #  #   #...# ##
+  ##$#####.$$$  #
+  #   $    .....#
+  #   ###########
+  #####
+;Title: Trapdooooooooors
+

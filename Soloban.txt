@@ -1,0 +1,146 @@
+;Title: Soloban
+;Description: This collection is currently composed of 8 levels. Each level contains only one
+;             package (hence the name of the collection). I created this collection of levels
+;             for the complete beginner who have never played Sokoban. It makes it possible
+;             familiarize with the goal of the play, its operation, moving of packages. After
+;             having finished this collection (in a little less than 30 minutes), the beginner
+;             can attack the collection of Novoban.
+;Author: François Marques
+;Email: sokoban@online.fr
+;Website: http://sokoban.online.fr
+
+ ####        ####
+##  ##########  ##
+#                #
+#  ############  #
+## ##  #  #   # ##
+ # #      #   # #
+ # #  ##  #  ## #
+ # ## #   #  #  #
+ #  # #      ## #
+ # ## #  ##   # ##
+## #  #########  #
+# $#             #
+#@ .#  #######  ##
+########     ####
+;Title: The spiral
+
+ #####
+ #   #
+## # ####
+#@      ###
+#   # #   #
+# # # $ # #
+#   ##    #
+# #    ####
+#.  #   #
+##### # #
+    #   #
+    #####
+;Title: Solo ban 2
+
+  ######
+###    ##########
+#   ##          #
+# # #.  ##### # #
+# # #####       #
+# #     # # # ###
+# # # #   # # #
+# # # # ### # #
+# # # @$  # # #
+# #   ### # # #
+# # ###     # #
+#        ## # #
+########      #
+       ########
+;Title: Solo ban 3
+
+#####  ####  #####
+#   ####  ####   #
+#   @     #    # ##
+## #####    #     #
+##       #    #   #
+#  #### ####  # ###
+#    #     #### ###
+# ##     #        #
+#    # # # #   #  #
+## # #   #    #.  #
+ #      #   #    ##
+ #    #   # #  #  #
+## #####     #    #
+#      # # #    # #
+#  #$#        # # #
+#  #    #  #  #   #
+###################
+;Title: Solo ban 4
+
+  ################
+ ##     #     #  #
+ #  ### # ### #  #
+ #               #
+### ## #  # #  # #
+#      #         #
+# # # ########  ##
+#       @ $  ##  #
+## ## #### # .   #
+ #    #  #   # ###
+ ##       #    ##
+ #  ### # # ##  #
+ #  ##      ### #
+ #     ####     #
+ #######  #######
+;Title: Solo ban 5
+
+ ##################
+ #   #  #    #  @.#
+ #      # ##   # ##
+##### #      #    #
+#   # # # ## ##   #
+#     # # ##    # #
+## #  # #    #  # #
+ # ###    ## # ## #
+## #   ## ## #    #
+#          # #  ###
+#  #  # ##    #   #
+#  #  #    #  #   #
+##### # ## ## ## ##
+#   $   #        #
+#   #  ##   ###  #
+############# ####
+;Title: Which way
+
+##################
+#    #     #  #  #
+#     #  #       #
+## #      # #    #
+#    # #      # ##
+#@ #    # #  # . #
+##   #     #     #
+#  #   #$#   # # #
+#   #     # #    #
+## #  # #       ##
+#    #      #  # #
+# #      #   #   #
+#   #  #   #   # #
+##################
+;Title: Scattered
+
+#################
+#   #  #     #  #
+#@     #     #  #
+###$#  ## #  #  ###
+#   # ### #    #  #
+# ##      #### #  #
+#  #   ##  #      #
+## ######  #   # ##
+#  ##   #  ####   #
+# ##    ####  #   #
+# ##  ##   #  # ###
+#  .#      #      #
+## ## ### ### #   #
+#      #  ### #####
+#  #   #          #
+#  #####  #####   #
+####   ####   #####
+;Title: The run
+

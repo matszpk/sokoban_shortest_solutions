@@ -1,0 +1,26 @@
+;Title: Vladimir Tockic Collection 2 Demo
+;Description: Just a glimpse of what is coming soon. If you like this classic-type of levels,
+;             make sure to check my previous collection.
+;Author: Vladimir Tockic
+;Email: vtockic@hotmail.com
+
+                ######
+                #    #
+             ####$## #
+   ###########     # #####
+  ##          $ $    #   #
+  #  # ########$##$ $ $  #
+  #    #...###  ##   ##$##
+  # $# #..  ## $####### ##
+  ##   #....    #   ###  #
+   #$$#...  #  ##        #
+   #  #....##  @# $####  #
+   ## ########$### ## ####
+##### ######## ###  #
+#   $      $ #      #
+#   # ######   ###  #
+### # #    ##### ####
+  #   #
+  #####
+;Title: 1
+

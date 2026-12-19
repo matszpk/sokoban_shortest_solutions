@@ -1,0 +1,28 @@
+;Title: Simplistic
+;Description: Simplistic collection by yotyot
+;Author: yotyot
+
+  #####
+###   ###
+# $ #   #
+# ..$.. #
+# $ #   #
+###$#####
+  #   #
+  # @ #
+  #   #
+  #####
+;Title: Reflection
+
+ #######
+ #  #  ###
+##$.#  $ #
+# $.   . #
+#   ######
+### ##  @#
+# ..  .$ #
+# $$ #.$##
+###  #  #
+  #######
+;Title: Rotational
+

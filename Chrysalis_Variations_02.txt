@@ -1,0 +1,422 @@
+;Title: Chrysalis Variations 02
+;Description: Chrysalis variations 2 Authors: David Buchweitz and Jordi Domenech Email:
+;             jd_sokoban@abelmartin.com Website: - David Buchweitz: http://www.letslogic.com -
+;             Jordi Domenech: http://www.abelmartin.com/rj/sokoban.html Date: August 2013
+;             Author's note: David Buchweitz has a great ability to create very imaginative
+;             structures. As the structure is the most important thing a puzzle, it is
+;             sometimes possible to obtain very good and amazing puzzles. These "variations"
+;             are modifications of some of his puzzles. For years, David Buchweitz keeps
+;             animated his website "Let's Logic" (www.letslogic.com), in which he posted his
+;             puzzles in the "Member Puzzles" section. - J.D. These levels are copyright (c)
+;             by David Buchweitz and Jordi Domenech and may be freely distributed for
+;             non-commercial use provided they remain unchanged, credited with the author's
+;             name, and provided the author is notified.
+;Author: Jordi Doménech
+;Email: jd2006@abelmartin.com
+;Website: http://www.abelmartin.com/rj/rj.html
+
+  #######
+  #     #
+### # # ###
+# $ $$$@  #
+#  ##. #$ #
+# $##..#  #
+#  .. .#$ #
+#  #...#  #
+#### ###$##
+   #  $   #
+   ####   #
+      #####
+;Title: Chrysalis Collection 5 #1 Leaking Bucket (a)
+
+  #####
+  # @ #
+### # #####
+# $ $$    #
+#  #  .#$ #
+# $##*.#  #
+#   . .#$ #
+#  #...#  #
+####.###$##
+   #  $   #
+   ####   #
+      #####
+;Title: Chrysalis Collection 5 #1 Leaking Bucket (b)
+
+ ####
+##  #######
+#         #
+# # ##### #
+# #.. $ # ##
+#  .# #    #
+## .... #$ #
+#  ##$###  #
+# $$ @  $$ #
+#  ######  #
+####    ####
+;Title: Chrysalis Collection 5 #3 Recliner
+
+###########
+#   #  #  #
+# $@*..*$ #
+#   #  #  #
+#####.$# ##
+#   #. # #
+# $ $ $  #
+# # #  # #
+# $ #.##.#
+###  .   #
+  ########
+;Title: Chrysalis Collection 5 #5 Bad Idea
+
+##### #####
+#   ###   #
+# $ # $ # #
+### $ #.$ #
+ #  ...  ##
+ #$#.#.#$#
+##  ...  #
+# $.# $ ###
+# # $ # $ #
+#   ### @ #
+##### #####
+;Title: Chrysalis Collection 5 #9 A Little Something Else
+
+#####
+#   #######
+# $.$.$.$ #
+###   . . #
+# $.$.$.$##
+# .$ $#@.#
+# $.$.$.$##
+###   . . #
+# $.$.$.$ #
+#   #######
+#####
+;Title: Chrysalis Collection 5 #13 Not so sweet sixteen
+
+    ######
+#####    #
+# $ $@$# ####
+# # ## $    #
+# #.$...# # #
+#  .  ..#$# #
+###.##  # # #
+#  .#####   #
+# # # $ $$# #
+#     #     #
+#############
+;Title: Chrysalis Collection 5 #16 On your marks (a)
+
+    ####
+#####  #
+# $ $@$######
+# # ##      #
+# #.$ ..# # #
+#  .. .. $# #
+###.#   # # #
+#   #####   #
+# # # $ $$# #
+#     #     #
+#############
+;Title: Chrysalis Collection 5 #16 On your marks (b)
+
+##### #####
+#...###   #
+#.$.    $ #
+#.*.# # $ #
+# $ # # $ #
+# $ # # $ #
+### # ##$ #
+# $ # #.**#
+# $ #$#. .#
+#@   $ .*.#
+###########
+;Title: Chrysalis Collection 5 #19 9x2
+
+    ######
+#####.   #
+#  $  .$ #
+# $#$*$#$#
+# .$...$ ##
+#. *.@.* .#
+## $...$. #
+ #$#$*$#$ #
+ # $.  $  #
+ #   .#####
+ ######
+;Title: Chrysalis Collection 5 #20 Quadcross
+
+   ##########
+ ###        #
+ #   ###### #
+ # #.#   .# #
+ # .....* # #
+ ###*#*#$## #
+ # *     ## #
+##.# #$# #  #
+# *.  $ $$  #
+# *# #$# #  #
+# $ @ $    ##
+#   # $#####
+#####  #
+    ####
+;Title: Chrysalis Collection 5 #22 Albatross
+
+    #####
+    #   ####
+    # # #  #
+    # $ # $#
+    ##  #  #  ####
+     #$ # $#  #  #
+#### #  #  #  # $#
+#  ###$   $#  #  #
+#   ...#   #### $#
+# # #@#  #$      #
+#.#$$$#     #$$ $#
+#.........#   #  #
+## ###.#########$#
+ #  .*.. #   #   #
+ ### #.#   #   #$#
+   # $ ######### ##
+   # #*           #
+   #   ########   #
+   #####      #####
+;Title: Chrysalis Collection 5 #23 Toy Pom
+
+####         ####
+#  ###########  #
+#$   $ $ $ $  $ #
+#  #$ $ $ $  #  #
+# $#        ##$ #
+#...#########...#
+#.$.#       #.$.#
+#...$ $ @ #  ...#
+#################
+;Title: Chrysalis Collection 5 #24 Another Sunday Silly
+
+   #####
+   #   ##########
+#### #          #
+#  .... ##$$$$# #
+# #      #@   # #
+# #....###$$$$# #
+# #           # #
+# ############# #
+#               #
+#################
+;Title: Chrysalis Collection 5 #27 Spring Loaded
+
+      #####
+#######  @#
+# * * * $ #
+#  * * *  #
+# * * * * #
+#  * * *  #
+# * * * * #
+#  * * *  #
+# . * * * #
+#   #######
+#####
+;Title: Chrysalis Collection 5 #29 Pain in the ass
+
+##########
+#     #  ##
+# $ $ $   #
+##$## # # #
+## #....* #
+#  #  .# ##
+# $# # @ #
+#    #####
+######
+;Title: Chrysalis Collection 5 #30 1st creation for 2013
+
+###############
+# $. . . . .  #
+# # $ $ $ $ @ #
+# ########## ##
+#            #
+##############
+;Title: Chrysalis Collection 5 #38 Bang Bang! (a)
+
+ #####
+##   #########
+# $... . . . #
+# # $ $ $ $$ #
+# ######### ###
+#           @ #
+########### # #
+          #   #
+          #####
+;Title: Chrysalis Collection 5 #38 Bang Bang! (b)
+
+##### #####
+#   ###. .#
+#  $  .$  #
+# $##.$ $.#
+## #.$ $.##
+ # .$*$. #
+##.$ $.# ##
+#.$ $.##$ #
+#  $.  $@ #
+#. .###  ##
+##### ####
+;Title: Chrysalis Collection 5 #40 Is it a bird...?
+
+    ####
+   ##  ##########
+   #  .         #
+   # #.## ##### #
+####$#. # $   # #
+#    . .$$#$#   #
+# ##### # #   # #
+# #   # # ##### #
+# # # .   $   # #
+# # $.#.#$#$#   #
+# ### # # #   ###
+#   # # @ #####
+### $ . # $   ###
+  ###.#.#$#$#   #
+    # #   #   # ###
+    # ### #####   #
+  ### . # $   # # #
+  #  ...#$#$#   # #
+  # ##.   #   ### #
+  #  ##########   #
+  ##            ###
+   ##############
+;Title: Chrysalis Collection 6 #3
+
+#####
+#   ########
+# #$$      #
+#. . . . ..#
+# #######.##
+# $ $ $ $$#
+###@      #
+  #########
+;Title: Chrysalis Collection 6 #7
+
+ ##########
+ #        ###
+ # ******@. #
+ # *      # #
+###****** # #
+#       * # #
+#  ****** # #
+#         # #
+###$####### #
+  #         #
+  ###########
+;Title: Chrysalis Collection 6 #12
+
+ #######
+ #     ####
+ # ###$*. #
+ #    *.# #
+### ###.  #
+# $ $ #.###
+#     #.$ #
+##$ $##.# #
+ #  $ #.$ #
+ ##   @.  #
+  ######  #
+       ####
+;Title: Chrysalis Collection 6 #19
+
+      ####
+    ###  #####
+    #        ###
+   ##$##. ##$  #
+ ###.  ##.$ .# ##
+ # $ $ #. #  .$ #
+##.#   $$.$.  # #
+#  ###$#  #$#$# #
+#  .# $ *. . .  ##
+##  . . .* $ #.  #
+ # #$#$#  #$###  #
+ # #  .$.$$   #.##
+ # $.  # .# $ $ #
+ ## #. $.##  .###
+  #  $## .##$##
+  ###        #
+    #####@ ###
+        ####
+;Title: Chrysalis Collection 6 #37
+
+###########
+#         #
+# ####### #
+# #   #   #
+# #   $ $ #
+# #$#$## ##
+#......# #
+# #$#$.$ #
+# #  @.# #
+# # $#.$ #
+# #   .###
+# ####. #
+#    $$ #
+######  #
+     ####
+;Title: Chrysalis Collection 6 #41
+
+      #####
+#######   ##
+#          #
+# #$***#$# ##
+#   # *     #
+###   *#### #
+  ### *   # #
+    ##*## # ##
+    # *  @#  #
+    # ***..  #
+    #     #  #
+    ##########
+;Title: Chrysalis Collection 6 #42
+
+    #####
+#####   #
+#  $  #$#
+# #$#.  #
+#  $ @ $###
+# #$$#$$  #
+# # .#. # #
+# # ...$# #
+# # .#. # #
+# ##.#.## #
+#    #    #
+###########
+;Title: Chrysalis Collection 6 #43
+
+#######
+#     ####
+# ###.#  #
+# # $ # $##
+# # #.  $ #
+# # $.### #
+#   $.$ # #
+##$#..*.*.#
+# $  .# # #
+#   #*  $ #
+### #   # #
+  # ##### #
+  #   @   #
+  #########
+;Title: Chrysalis Collection 6 #44
+
+       #####
+   #####   ##
+   #   $    #
+ ###.# $# # #
+ # $.  $ .# #
+ # #.####.# #
+ # #.  $ .  #
+ #   ##$#.###
+##$### $  #
+# * *    ##
+# #   #@ #
+#   ######
+#####
+;Title: Chrysalis Collection 6 #47
+

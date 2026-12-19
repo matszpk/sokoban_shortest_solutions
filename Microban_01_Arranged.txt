@@ -1,0 +1,46 @@
+;Title: Microban 01 Arranged
+;Description: Arrangements of David W. Skinner's levels They are published with David W.
+;             Skinner's permission original level page:
+;             http://users.bentonrea.com/~sasquatch/sokoban/
+;Author: York Shen
+;Email: linashen@ms28.hinet.net
+
+  #####
+  #   #
+  # # #######
+  #  *  #   #
+  ## ##   # #
+  #   * #*  #
+### # # # ###
+#  *#$+   #
+# #   ## ##
+#   #  *  #
+####### # #
+      #   #
+      #####
+;Title: Microban 101a
+
+   #####
+   # @ #
+  ##   ##
+###.$$$.###
+#  $...$  #
+#  $.#.$  #
+#  $.*.$  #
+###.$$$.###
+  ## . ##
+   #   #
+   #####
+;Title: Microban 145a
+
+ #######
+##  .  ##
+# .$$$. #
+# $ + $ #
+#.$.*.$.#
+# $ . $ #
+# .$$$. #
+##  .  ##
+ #######
+;Title: Microban 146a
+

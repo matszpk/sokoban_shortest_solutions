@@ -1,0 +1,130 @@
+;Title: Numbers
+;Description: This collection consists of 10 levels: one for each digit. The difficulty of the
+;             levels varies. I think that you will be able to test them profitably.
+;Author: François Marques
+;Email: sokoban@online.fr
+;Website: http://sokoban.online.fr
+
+  ###
+ # @.#
+# $$* #
+#  #. #
+#     #
+# $#  #
+ #  .#
+  ###
+;Title: Zero
+
+  ####
+ ##  #
+#    #
+#    #
+###$$#
+  #..#
+  #..#
+ #@$$ #
+ #    #
+ ######
+;Title: Number 1
+
+ ####
+##   #
+#    .#
+# .#  #
+###@  #
+ # $ #
+## $ #
+# $ ####
+# $.   #
+#    . #
+########
+;Title: Two
+
+########
+#      #
+#@$ $$ #
+####  #
+#  ##  #
+#  #. .#
+#   .  #
+ #    #
+  ####
+;Title: Three
+
+    ###
+   #  #
+  #   #
+ # #.$##
+#  ..@ #
+#  $$* #
+####   #
+   #  #
+   ####
+;Title: Four
+
+  #######
+ ##     #
+##    $ #
+# $ #####
+# $$@$ #
+#       #
+#####   #
+#. # #  #
+#. .##  #
+#       #
+ #. .  #
+  #####
+;Title: Five
+
+  ####
+ # .. #
+#.@*$  #
+#  #   #
+#  #####
+#. $  #
+#  $   #
+#.###  #
+# $ $  #
+ #    #
+  ####
+;Title: Six
+
+########
+#      #
+# $ $  #
+#### $ #
+  #.$ ##
+  #. ##
+ ##.@##
+ # .  #
+ # $$ #
+ # . ##
+  #.$#
+  #. #
+  ####
+;Title: Seven
+
+ #####
+## @ ##
+# .$. #
+# $.$ #
+ #$.$#
+#  .  #
+# $.$ #
+# .$. #
+##   ##
+ #####
+;Title: Eight
+
+  ######
+ #  .  ##
+#  *.*  ##
+# $#.#$  #
+# $   $  #
+#######  #
+#   ###  #
+# $.$.$  #
+## .@.  #
+ #######
+;Title: Nine
+
